@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_two_tables",
+  "source_file": "two tables.sas",
+  "source_blob_sha": "de2e8ab2157fc3e750e50df24ca3987f287adaa1",
+  "source_commit": "75c5d1f24456c5886b93f10c070ad5fe9223dc39",
+  "notes": "Script copied unmodified; reads SASHELP data directly."
+}

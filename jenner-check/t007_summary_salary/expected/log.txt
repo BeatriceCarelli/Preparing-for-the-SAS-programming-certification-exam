@@ -1,0 +1,66 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sample rows standing in for the cr.employee_current table the script reads */
+5          libname cr ".";
+NOTE: Library CR assigned path=..
+6          data cr.employee_current;
+7            input Department :$12. Salary;
+8            datalines;
+15         ;
+16         run;
+
+NOTE: The data set CR.EMPLOYEE_CURRENT has 6 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18         /* Read the cr.employee_current table and create a summary table named salary that calculates TotalSalary (sum of Salary) for each department.
+19         In the output table, include only one row for each department.
+20
+21         Create a new table named salaryforecast that reads the salary summary table.
+22
+23         For each row in the salary table, write three rows to the salaryforecast table. For the first row written to the salaryforecast table,
+24         create a column named Year that is equal to 1. Increase TotalSalary by 3% (multiply by 1.03). Write additional rows to
+25         the output table with Year equal to 2 and 3 and TotalSalary increased
+26         by an additional 3%. Display TotalSalary as currency values rounded to the nearest whole number. */
+27
+28
+29
+30         proc means data=cr.employee_current noprint;
+31             var Salary;
+32             class Department;
+33             output out=salary sum=TotalSalary;
+34             ways 1;
+35         run;
+NOTE: The data set WORK.SALARY has 3 observations and 4 variables.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+36
+37         data salaryforecast;
+38             set salary;
+39             format TotalSalary dollar12.;
+40             Year=1;
+41             TotalSalary=TotalSalary*1.03;
+42             output;
+43             Year=2;
+44             TotalSalary=TotalSalary*1.03;
+45             output;
+46             Year=3;
+47             TotalSalary=TotalSalary*1.03;
+48             output;
+49         run;
+
+NOTE: There were 3 observations read from the data set WORK.SALARY.
+NOTE: The data set WORK.SALARYFORECAST has 9 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

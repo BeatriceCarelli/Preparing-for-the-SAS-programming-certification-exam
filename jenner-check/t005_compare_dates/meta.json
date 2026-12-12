@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_compare_dates",
+  "source_file": "compare two dates.sas",
+  "source_blob_sha": "7ac68977013f93d11004685812099ca809cb33da",
+  "source_commit": "75c5d1f24456c5886b93f10c070ad5fe9223dc39",
+  "notes": "Script copied unmodified; reads SASHELP data directly."
+}

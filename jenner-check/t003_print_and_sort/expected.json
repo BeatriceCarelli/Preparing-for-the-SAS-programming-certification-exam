@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-12T16:04:30.284108Z",
+  "_captured_run_id": "r_2e9d3f646438477a92a8ba5619d92e3c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: There were 68 observations read from the data set SASHELP.BASEBALL.",
+    "NOTE: The data set WORK.BASEBALL_SORT has 68 observations and 24 variables.",
+    "NOTE: PROCEDURE SORT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

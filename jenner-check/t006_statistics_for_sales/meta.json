@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_statistics_for_sales",
+  "source_file": "statistics for sales.sas",
+  "source_blob_sha": "029125e3e7360533db8408ca544fd51e657a2730",
+  "source_commit": "75c5d1f24456c5886b93f10c070ad5fe9223dc39",
+  "notes": "Script copied unmodified; autoexec supplies a small sample table in place of the cr library table the script reads."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_summary_salary",
+  "source_file": "summary salary.sas",
+  "source_blob_sha": "0668ff623c337eaa870a7a16908792a37e501ef3",
+  "source_commit": "75c5d1f24456c5886b93f10c070ad5fe9223dc39",
+  "notes": "Script copied unmodified; autoexec supplies a small sample table in place of the cr library table the script reads."
+}

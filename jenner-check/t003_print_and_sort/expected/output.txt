@@ -1,0 +1,286 @@
+                                                Baseball Team Statistics         16:04 Saturday, December 12, 2026     1
+
+-------------------------------------------------- Team name=Atlanta ---------------------------------------------------
+
+                                                        Years
+                                                          in       Times               Home
+                                                        major     at bat     Hits      runs
+                           Player name     Position    leagues    (1986)    (1986)    (1986)
+
+                           Horner, Bob        1B           9        517       141       27
+                           James, Dion        LF           4        387       110        0
+                           Murphy, Dale       CF          11        614       163       29
+                           ------------                           ------    ------    ------
+                           Team                                    1518       414       56
+
+------------------------------------------------- Team name=Baltimore --------------------------------------------------
+
+                                                         Years
+                                                           in       Times               Home
+                                                         major     at bat     Hits      runs
+                           Player name      Position    leagues    (1986)    (1986)    (1986)
+
+                           Dempsey, Rick       C           18        327        68       13
+                           Murray, Eddie       1B          10        495       151       17
+                           Ripken, Cal         SS           6        627       177       25
+                           -------------                           ------    ------    ------
+                           Team                                     1449       396       55
+
+--------------------------------------------------- Team name=Boston ---------------------------------------------------
+
+                                                         Years
+                                                           in       Times               Home
+                                                         major     at bat     Hits      runs
+                           Player name      Position    leagues    (1986)    (1986)    (1986)
+
+                           Baylor, Don         DH          17        585       139        31
+                           Boggs, Wade         3B           5        580       207         8
+                           Buckner, Bill       1B          18        629       168        18
+                           Evans, Dwight       RF          15        529       137        26
+                           Rice, Jim           LF          13        618       200        20
+                           -------------                           ------    ------    ------
+                           Team                                     2941       851       103
+
+------------------------------------------------- Team name=California -------------------------------------------------
+
+                                                         Years
+                                                           in       Times               Home
+                                                         major     at bat     Hits      runs
+                          Player name       Position    leagues    (1986)    (1986)    (1986)
+
+                          Downing, Brian       LF          14        513       137       20
+                          Joyner, Wally        1B           1        593       172       22
+                          --------------                           ------    ------    ------
+                          Team                                      1106       309       42
+
+-------------------------------------------------- Team name=Chicago ---------------------------------------------------
+
+                                                         Years
+                                                           in       Times               Home
+                                                         major     at bat     Hits      runs
+                          Player name       Position    leagues    (1986)    (1986)    (1986)
+
+                          Baines, Harold       RF          7         570       169       21
+                          Sandberg, Ryne       2B          6         627       178       14
+                          --------------                           ------    ------    ------
+                          Team                                      1197       347       35
+
+------------------------------------------------- Team name=Cincinnati -------------------------------------------------
+
+                                                        Years
+                                                          in       Times               Home
+                                                        major     at bat     Hits      runs
+                           Player name     Position    leagues    (1986)    (1986)    (1986)
+
+                           Bell, Buddy        3B          15        568       158       20
+                           Daniels, Kal       LF           1        181        58        6
+                           Davis, Eric        CF           3        415       115       27
+                           Diaz, Bo           C           10        474       129       10
+                           Parker, Dave       RF          14        637       174       31
+                           Rose, Pete         1B          24        237        52        0
+                           ------------                           ------    ------    ------
+                           Team                                    2512       686       94
+
+------------------------------------------------- Team name=Cleveland --------------------------------------------------
+
+                                                          Years
+                                                            in       Times               Home
+                                                          major     at bat     Hits      runs
+                          Player name        Position    leagues    (1986)    (1986)    (1986)
+
+                          Bernazard, Tony       2B          8         562       169       17
+                          Jacoby, Brook         3B          5         583       168       17
+                          ---------------                           ------    ------    ------
+                          Team                                       1145       337       34
+
+-------------------------------------------------- Team name=Detroit ---------------------------------------------------
+
+                                                         Years
+                                                           in       Times               Home
+                                                         major     at bat     Hits      runs
+                          Player name       Position    leagues    (1986)    (1986)    (1986)
+
+                          Lemon, Chet          CF          12        403       101       12
+                          Parrish, Lance       C           10        327        84       22
+                          Trammell, Alan       SS          10        574       159       21
+                          --------------                           ------    ------    ------
+                          Team                                      1304       344       55
+
+-------------------------------------------------- Team name=Houston ---------------------------------------------------
+
+                                                        Years
+                                                          in       Times               Home
+                                                        major     at bat     Hits      runs
+                           Player name     Position    leagues    (1986)    (1986)    (1986)
+
+                           Ashby, Alan        C           14        315        81        7
+                           Bass, Kevin        RF           5        591       184       20
+                           Davis, Glenn       1B           3        574       152       31
+                           ------------                           ------    ------    ------
+                           Team                                    1480       417       58
+
+------------------------------------------------ Team name=Kansas City -------------------------------------------------
+
+                                                         Years
+                                                           in       Times               Home
+                                                         major     at bat     Hits      runs
+                           Player name      Position    leagues    (1986)    (1986)    (1986)
+
+                           Brett, George       3B          14        441       128       16
+
+------------------------------------------------ Team name=Los Angeles -------------------------------------------------
+
+                                                          Years
+                                                            in       Times               Home
+                                                          major     at bat     Hits      runs
+                          Player name        Position    leagues    (1986)    (1986)    (1986)
+
+                          Guerrero, Pedro       3B          9         174        61        5
+                          Sax, Steve            2B          6         633       210        6
+                          ---------------                           ------    ------    ------
+                          Team                                        807       271       11
+
+------------------------------------------------- Team name=Milwaukee --------------------------------------------------
+
+                                                        Years
+                                                          in       Times               Home
+                                                        major     at bat     Hits      runs
+                           Player name     Position    leagues    (1986)    (1986)    (1986)
+
+                           Yount, Robin       CF          13        522       163        9
+
+------------------------------------------------- Team name=Minnesota --------------------------------------------------
+
+                                                         Years
+                                                           in       Times               Home
+                                                         major     at bat     Hits      runs
+                          Player name       Position    leagues    (1986)    (1986)    (1986)
+
+                          Brunansky, Tom       RF          6         567       152       23
+                          Hrbek, Kent          1B          6         550       147       29
+                          Puckett, Kirby       CF          3         680       223       31
+                          --------------                           ------    ------    ------
+                          Team                                      1797       522       83
+
+-------------------------------------------------- Team name=Montreal --------------------------------------------------
+
+                                                         Years
+                                                           in       Times               Home
+                                                         major     at bat     Hits      runs
+                           Player name      Position    leagues    (1986)    (1986)    (1986)
+
+                           Brooks, Hubie       SS           7        306       104       14
+                           Dawson, Andre       CF          11        496       141       20
+                           Raines, Tim         LF           8        580       194        9
+                           -------------                           ------    ------    ------
+                           Team                                     1382       439       43
+
+-------------------------------------------------- Team name=New York --------------------------------------------------
+
+                                                           Years
+                                                             in       Times               Home
+                                                           major     at bat     Hits      runs
+                        Player name           Position    leagues    (1986)    (1986)    (1986)
+
+                        Carter, Gary             C           13        490       125        24
+                        Henderson, Rickey        LF           8        608       160        28
+                        Hernandez, Keith         1B          13        551       171        13
+                        Mattingly, Don           1B           5        677       238        31
+                        Mitchell, Kevin          SS           2        328        91        12
+                        Strawberry, Darryl       RF           4        475       123        27
+                        Wilson, Mookie           CF           7        381       110         9
+                        Winfield, Dave           RF          14        565       148        24
+                        ------------------                           ------    ------    ------
+                        Team                                          4075      1166       168
+
+-------------------------------------------------- Team name=Oakland ---------------------------------------------------
+
+                                                          Years
+                                                            in       Times               Home
+                                                          major     at bat     Hits      runs
+                         Player name         Position    leagues    (1986)    (1986)    (1986)
+
+                         Canseco, Jose          RF          2         600       144       33
+                         Davis, Mike            RF          7         489       131       19
+                         Lansford, Carney       3B          9         591       168       19
+                         ----------------                           ------    ------    ------
+                         Team                                        1680       443       71
+
+------------------------------------------------ Team name=Philadelphia ------------------------------------------------
+
+                                                         Years
+                                                           in       Times               Home
+                                                         major     at bat     Hits      runs
+                          Player name       Position    leagues    (1986)    (1986)    (1986)
+
+                          Hayes, Von           1B           6        610       186       19
+                          Samuel, Juan         2B           4        591       157       16
+                          Schmidt, Mike        3B          14        552       160       37
+                          Thompson, Milt       CF           3        299        75        6
+                          --------------                           ------    ------    ------
+                          Team                                      2052       578       78
+
+------------------------------------------------- Team name=Pittsburgh -------------------------------------------------
+
+                                                        Years
+                                                          in       Times               Home
+                                                        major     at bat     Hits      runs
+                            Player name    Position    leagues    (1986)    (1986)    (1986)
+
+                            Ray, Johnny       2B          6         579       174        7
+
+------------------------------------------------- Team name=San Diego --------------------------------------------------
+
+                                                           Years
+                                                             in       Times               Home
+                                                           major     at bat     Hits      runs
+                         Player name          Position    leagues    (1986)    (1986)    (1986)
+
+                         Gwynn, Tony             RF          5         642       211       14
+                         McReynolds, Kevin       CF          4         560       161       26
+                         -----------------                           ------    ------    ------
+                         Team                                         1202       372       40
+
+-------------------------------------------------- Team name=Seattle ---------------------------------------------------
+
+                                                          Years
+                                                            in       Times               Home
+                                                          major     at bat     Hits      runs
+                         Player name         Position    leagues    (1986)    (1986)    (1986)
+
+                         Bradley, Phil          LF          4         526       163       12
+                         Tartabull, Danny       RF          3         511       138       25
+                         ----------------                           ------    ------    ------
+                         Team                                        1037       301       37
+
+-------------------------------------------------- Team name=St Louis --------------------------------------------------
+
+                                                          Years
+                                                            in       Times               Home
+                                                          major     at bat     Hits      runs
+                         Player name         Position    leagues    (1986)    (1986)    (1986)
+
+                         Clark, Jack            1B          12        232        55        9
+                         Coleman, Vince         LF           2        600       139        0
+                         Herr, Tommy            2B           8        559       141        2
+                         McGee, Willie          CF           5        497       127        7
+                         Pendleton, Terry       3B           3        578       138        1
+                         Smith, Ozzie           SS           9        514       144        0
+                         ----------------                           ------    ------    ------
+                         Team                                        2980       744       19
+
+-------------------------------------------------- Team name=Toronto ---------------------------------------------------
+
+                                                          Years
+                                                            in       Times               Home
+                                                          major     at bat     Hits      runs
+                          Player name        Position    leagues    (1986)    (1986)    (1986)
+
+                          Barfield, Jesse       RF          6          589      170        40
+                          Bell, George          LF          6          641      198        31
+                          Moseby, Lloyd         CF          7          589      149        21
+                          ---------------                           ------    ------    ------
+                          Team                                        1819      517        92
+                                                                    ======    ======    ======
+                                                                     35025     9919      1206
+

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-12T16:04:30.321276Z",
+  "_captured_run_id": "r_e4f9e1394c5647eb98ba0e2bf72fa40c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Library CR assigned path=..",
+    "NOTE: The data set CR.EMPLOYEE_CURRENT has 6 observations and 2 variables.",
+    "NOTE: DATA statement used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

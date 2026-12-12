@@ -1,0 +1,25 @@
+                                                   The Jenner System             16:04 Saturday, December 12, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                 Blood pressure status
+
+                                                                   Cumulative    Cumulative
+                             BP_Status    Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             High               20       40.00            20        40.00
+                             Normal             30       60.00            50       100.00
+                                                   The Jenner System             16:04 Saturday, December 12, 2026     2
+
+                                                  The MEANS Procedure
+
+                            N
+ Blood pressure status    Obs    Variable     Label                            Minimum         Maximum            Mean
+ ---------------------------------------------------------------------------------------------------------------------
+ High                      20    Systolic     Systolic blood pressure              140             162             152
+                                 Diastolic    Diastolic blood pressure              84              96              91
+
+ Normal                    30    Systolic     Systolic blood pressure              112             138             126
+                                 Diastolic    Diastolic blood pressure              70              84              77
+ ---------------------------------------------------------------------------------------------------------------------
+

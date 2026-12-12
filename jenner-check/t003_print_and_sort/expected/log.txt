@@ -1,0 +1,31 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          proc sort data=sashelp.baseball out=baseball_sort;
+5              by Team Name;
+6          run;
+NOTE: There were 68 observations read from the data set SASHELP.BASEBALL.
+NOTE: The data set WORK.BASEBALL_SORT has 68 observations and 24 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+7
+8          title "Baseball Team Statistics";
+9          proc print data=baseball_sort label;
+10             by Team;
+11             id Name;
+12             var Position YrMajor nAtBat nHits nHome;
+13             sum nAtBat nHits nHome;
+14         run;
+
+NOTE: There were 68 observations read from the data set WORK.BASEBALL_SORT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15
+16         /*The ID statement can be used to specify a column to identify rows and replace the OBS column. */
