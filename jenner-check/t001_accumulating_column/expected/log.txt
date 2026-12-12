@@ -1,0 +1,38 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*Read the sashelp.stocks table and create a new table named stocks_total.
+5
+6          Include only rows where the Date is in 2005.
+7
+8          Create an accumulating column for Volume named YTDVolume that is a running total of Volume for each stock.*/
+9
+10         proc sort data=sashelp.stocks out=stocks_sort;
+11             by Stock Date;
+12             where year(Date)=2005;
+13         run;
+NOTE: There were 36 observations read from the data set SASHELP.STOCKS.
+      WHERE YEAR(Date)=2005;
+NOTE: The data set WORK.STOCKS_SORT has 36 observations and 8 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+14
+15         data stocks_total;
+16             set stocks_sort;
+17             by Stock;
+18             if first.Stock then YTDVolume=0;
+19             YTDVolume+Volume;
+20             format YTDVolume comma15.;
+21         run;
+
+NOTE: There were 36 observations read from the data set WORK.STOCKS_SORT.
+NOTE: The data set WORK.STOCKS_TOTAL has 36 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

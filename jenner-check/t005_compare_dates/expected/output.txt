@@ -1,0 +1,16 @@
+                                                      NEW ATTEMPT                16:04 Saturday, December 12, 2026     1
+
+                                  erste_                                  date_
+                           Obs    besuch            tday     date_nk    nk_12mon    neukunde
+
+                            1     30-06-2020    20200101    20200630    20210630
+
+                                                      NEW ATTEMPT                16:04 Saturday, December 12, 2026     2
+                                                    WITHOUT FORMATS
+
+                                                                       date_
+                                       erste_                 date_     nk_
+                                Obs    besuch         tday      nk     12mon    neukunde
+
+                                 1     30-06-2020    21915    22096    22461       .
+
